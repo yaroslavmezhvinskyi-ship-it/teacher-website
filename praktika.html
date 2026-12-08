@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Меню практика</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+/* Шапка */
+header {
+  background: linear-gradient(90deg, #0078d7, #2ecc71);
+  padding: 15px;
+}
+
+/* Меню */
+nav {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* === PRACTICE DROPDOWN === */
+.dropdown {
+  position: relative;
+}
+
+/* Кнопка */
+.dropbtn {
+  color: white;
+  cursor: pointer;
+}
+
+/* Випадаюче меню */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 30px;
+  left: 0;
+  background: white;
+  min-width: 160px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Пункти */
+.dropdown-content a {
+  display: block;
+  padding: 10px;
+  color: black;
+}
+
+.dropdown-content a:hover {
+  background: #f0f0f0;
+}
+
+/* ПОЯВА ПРИ НАВЕДЕННІ */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+</style>
+<link rel="stylesheet" href="unified-header.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body>
+
+<header id="unified-header"><div class="unified-inner"><a class="unified-logo" href="index.html">Межвинський Ярослав</a><nav class="unified-nav" aria-label="Головне меню"><a href="index.html">Головна</a><a href="about.html">Про вчителя</a><a href="classes.html">Класи</a><a href="students.html">Для учнів</a><a href="parents.html">Для батьків</a><a href="gallery.html">Галерея</a><div class="unified-drop"><a href="informatyka-zpto-floryst.html">Інформатика у ЗП(ПТ)О</a><button type="button" class="unified-toggle" aria-label="Відкрити підменю інформатики" aria-expanded="false">▾</button><div class="unified-sub"><a href="informatyka-zfpo.html">Інформатика ЗФПО</a></div></div><a href="pedagogichna-praktyka.html">Практика</a><a href="contact.html">Контакти</a></nav></div></header><main style="padding:20px;text-align:center"><h1>Практика</h1><a href="praktik.html">Практичні завдання</a> · <a href="practice-2.html">Практична № 2</a></main>
+
+<script src="unified-menu.js"></script></body>
+</html>
